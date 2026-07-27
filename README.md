@@ -90,18 +90,6 @@ Open your browser and visit:
 http://127.0.0.1:8000/
 ```
 
-## 📷 Screenshots
-
-You can add screenshots of your portfolio here.
-
-Example:
-
-```
-screenshots/
-    home.png
-    about.png
-    projects.png
-```
 
 ## 📚 Future Improvements
 
@@ -123,7 +111,7 @@ screenshots/
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/rakshithakc488-do
-- LinkedIn: *(Add your LinkedIn profile link here)*
+- LinkedIn: linkedin.com/in/rakshitha-k-c-3342jl
 
 ## ⭐ Support
 
