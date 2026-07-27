@@ -1,0 +1,149 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block content %}
+
+<section class="contact">
+
+    <div class="contact-title">
+
+        <h1>Contact Me</h1>
+
+        <p>Feel free to get in touch with me.</p>
+
+    </div>
+
+    <div class="contact-container">
+
+        <!-- Contact Information -->
+
+        <div class="contact-info">
+
+            <h2>Get In Touch</h2>
+
+            <p>
+                I'm always interested in learning new technologies,
+                internships, and full-time opportunities.
+                Feel free to contact me.
+            </p>
+
+            <div class="info-box">
+
+                <i class="fas fa-user"></i>
+
+                <div>
+
+                    <h3>Name</h3>
+
+                    <p>Rakshitha K C</p>
+
+                </div>
+
+            </div>
+
+            <div class="info-box">
+
+                <i class="fas fa-envelope"></i>
+
+                <div>
+
+                    <h3>Email</h3>
+
+                    <p>rakshithakc488@gmail.com</p>
+
+                </div>
+
+            </div>
+
+            <div class="info-box">
+
+                <i class="fas fa-phone"></i>
+
+                <div>
+
+                    <h3>Phone</h3>
+
+                    <p>+91 9900123371</p>
+
+                </div>
+
+            </div>
+
+            <div class="info-box">
+
+                <i class="fas fa-location-dot"></i>
+
+                <div>
+
+                    <h3>Location</h3>
+
+                    <p>Hassan, Karnataka, India</p>
+
+                </div>
+
+            </div>
+
+            <div class="social-icons">
+
+                <a href="https://www.linkedin.com/in/rakshitha-k-c-3334883a1/" target="_blank">
+
+                    <i class="fab fa-linkedin"></i>
+
+                </a>
+
+                <a href="https://github.com/rakshithakc488-do" target="_blank">
+
+                    <i class="fab fa-github"></i>
+
+                </a>
+
+                <a href="mailto:rakshithakc488@gmail.com">
+
+                    <i class="fas fa-envelope"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Contact Form -->
+
+        <div class="contact-form">
+
+            <form>
+
+                <input type="text"
+                       placeholder="Your Name"
+                       required>
+
+                <input type="email"
+                       placeholder="Your Email"
+                       required>
+
+                <input type="text"
+                       placeholder="Subject"
+                       required>
+
+                <textarea rows="6"
+                          placeholder="Write Your Message..."
+                          required></textarea>
+
+                <button type="submit">
+
+                    <i class="fas fa-paper-plane"></i>
+
+                    Send Message
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

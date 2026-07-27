@@ -1,0 +1,147 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block content %}
+
+
+
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="left">
+
+            <h3>Hello, I'm</h3>
+
+            <h1>Rakshitha K C</h1>
+
+            <h2>Python Full Stack Developer</h2>
+
+            <p>
+
+                Motivated MCA student with strong knowledge of
+                Python, SQL, HTML, CSS, JavaScript and Machine Learning.
+                Passionate about developing modern web applications
+                and solving real-world problems.
+
+            </p>
+
+            <div class="buttons">
+
+                <a href="{% url 'projects' %}" class="btn">
+                    View Projects
+                </a>
+
+                <a href="{% url 'contact' %}" class="btn btn2">
+                    Contact Me
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- <div class="right">
+
+            <img src="{% static 'images/profile.jpg' %}" alt="Profile">
+
+        </div> -->
+
+    </div>
+
+</section>
+
+<section class="skills-preview">
+
+    <h2>Technical Skills</h2>
+
+    <div class="skill-container">
+
+        <div class="skill-card">
+
+            <i class="fab fa-python"></i>
+
+            <h3>Python</h3>
+
+        </div>
+
+        <div class="skill-card">
+
+            <i class="fas fa-database"></i>
+
+            <h3>SQL</h3>
+
+        </div>
+
+        <div class="skill-card">
+
+            <i class="fab fa-html5"></i>
+
+            <h3>HTML</h3>
+
+        </div>
+
+        <div class="skill-card">
+
+            <i class="fab fa-css3-alt"></i>
+
+            <h3>CSS</h3>
+
+        </div>
+
+        <div class="skill-card">
+
+            <i class="fab fa-js-square"></i>
+
+            <h3>JavaScript</h3>
+
+        </div>
+
+        <div class="skill-card">
+
+            <i class="fas fa-brain"></i>
+
+            <h3>Machine Learning</h3>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="highlights">
+
+    <h2>Highlights</h2>
+
+    <div class="highlight-container">
+
+        <div class="highlight-card">
+
+            <h3>🎓 MCA Student</h3>
+
+            <p>ATME College of Engineering, Mysore</p>
+
+        </div>
+
+        <div class="highlight-card">
+
+            <h3>💼 Internship</h3>
+
+            <p>Python Full Stack Intern at Pentagon Space</p>
+
+        </div>
+
+        <div class="highlight-card">
+
+            <h3>🚀 Projects</h3>
+
+            <p>Fake Review Detection & YOLOv8 Microplastic Detection</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}
